@@ -1,0 +1,17 @@
+<p align="center">
+  <img src="logo.png" width="560" alt="Derthworks" />
+</p>
+
+<p align="center"><b>Plugins and tools that keep ticking.</b></p>
+
+Derthworks is a small studio for Minecraft server plugins and everyday tools, run by [derthert](https://github.com/derthert).
+
+### How we build
+
+- **One job, done well.** Small plugins that are easy to set up and easy to live with.
+- **Open source.** You can read the code of everything we release here.
+- **Made for real servers.** Built by someone who runs one.
+
+### What's next
+
+Our first plugin is on its way. Follow the organization to see it land.
