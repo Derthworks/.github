@@ -15,3 +15,7 @@ Derthworks is a small studio for Minecraft server plugins and everyday tools, ru
 ### What's next
 
 Our first plugin is on its way. Follow the organization to see it land.
+
+<p align="center">
+  <a href="https://discord.gg/WXf36TkZyD"><img src="discord.png" width="560" alt="Join our Discord" /></a>
+</p>
