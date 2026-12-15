@@ -19,3 +19,7 @@ Our first plugin is on its way. Follow the organization to see it land.
 <p align="center">
   <a href="https://discord.derthworks.com"><img src="discord.webp" width="560" alt="Join our Discord" /></a>
 </p>
+
+<p align="center">
+  Also on <a href="https://www.instagram.com/derthworks/">Instagram</a>
+</p>
