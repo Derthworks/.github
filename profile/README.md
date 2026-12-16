@@ -17,9 +17,9 @@ Derthworks is a small studio for Minecraft server plugins, run by [derthert](htt
 | Plugin | What it does | Runs on | Links |
 | --- | --- | --- | --- |
 | [CitizensScale](https://github.com/Derthworks/CitizensScale) | Resize Citizens NPCs, from tiny to giant, with one command | Paper, Spigot, Purpur, Folia. Minecraft 1.20.5 to 26.4 | [Download](https://modrinth.com/plugin/citizensscale) · [Docs](https://docs.derthworks.com/citizensscale/) |
-| [LockChest](https://github.com/Derthworks/LockChest) | Put a sign on a chest and it is yours | Paper, Spigot, Purpur, Folia. Minecraft 1.20 to 26.4 | In the workshop · [Docs](https://docs.derthworks.com/lockchest/) |
+| [LockChest](https://github.com/Derthworks/LockChest) | Put a sign on a chest and it is yours | Paper, Spigot, Purpur, Folia. Minecraft 1.20 to 26.4 | [Download](https://modrinth.com/plugin/lockchest) · [Docs](https://docs.derthworks.com/lockchest/) |
 
-Downloads are on [Modrinth](https://modrinth.com/plugin/citizensscale). More at [derthworks.com](https://derthworks.com).
+Downloads are on [Modrinth](https://modrinth.com/organization/derthworks). More at [derthworks.com](https://derthworks.com).
 
 <p align="center">
   <a href="https://discord.derthworks.com"><img src="discord.webp" width="560" alt="Join our Discord" /></a>
